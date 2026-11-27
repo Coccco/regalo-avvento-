@@ -1,0 +1,11 @@
+// Le uniche cose da cambiare. Le due chiavi di Supabase sono pubbliche per natura:
+// la sicurezza la fanno il codice segreto e le regole sul server.
+window.CONFIG = {
+  SUPABASE_URL: "https://edmzapnarznzpuvslkvr.supabase.co",
+  SUPABASE_KEY: "sb_publishable_Z1wzbm4XH-nhJZNTI4Ywww_YVbvtomL", // "Publishable key" o "anon public"
+
+  DEFAULT_SLUG: "", // nessun calendario senza ?c=nome
+  NOME_LEI: "",
+  FIRMA: "",
+  INTRO: "Una piccola sorpresa al giorno, fino a Natale.",
+};
